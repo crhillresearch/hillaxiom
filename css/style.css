@@ -522,7 +522,7 @@ align-items: flex-start; display: flex; flex-direction: row; }
 }
 .paper-links a { width: 4.5rem; }
 .paper-group .paper-links a,
-#achievements .paper-links a {
+#discoveries .paper-links a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -540,7 +540,7 @@ align-items: flex-start; display: flex; flex-direction: row; }
   text-decoration: none;
 }
 .paper-group .paper-links a:hover,
-#achievements .paper-links a:hover {
+#discoveries .paper-links a:hover {
   color: var(--fg-strong);
   background: var(--bg-mid);
   border-color: var(--dim);
@@ -697,15 +697,15 @@ footer {
 .home-page .site-header-nav-secondary { display: flex; align-items: center; gap: 0.25rem; margin-left: auto; }
 .home-page .site-header-nav i { font-size: 0.75rem; }
 .home-page .mobile-explore { display: none; }
-.home-page .container > #software { padding-top: 1.8rem; }
+.home-page .container > #code { padding-top: 1.8rem; }
 .home-page .container > section + section { margin-top: 0; }
 .home-page .container > #papers,
-.home-page .container > #achievements {
+.home-page .container > #discoveries {
   border-top: 1px solid var(--border);
   padding-top: 2.6rem;
 }
-.home-page .container > #software,
-.home-page .container > #papers { padding-bottom: 2.8rem; }
+.home-page .container > #code,
+.home-page .container > #discoveries { padding-bottom: 2.8rem; }
 .home-page .software-links { flex-wrap: wrap; gap: 0.3rem 1.1rem; }
 .home-page .unlocked-grid {
   display: grid;
@@ -738,9 +738,9 @@ footer {
 .home-page .unlocked-group .paper { border-bottom: 1px solid var(--border); }
 .home-page .paper-group .paper:last-child,
 .home-page .unlocked-group .paper:last-child { border-bottom: 0; }
-.home-page #software .section-title,
+.home-page #code .section-title,
 .home-page #papers .section-title,
-.home-page #achievements .section-title { margin-bottom: 1.4rem; }
+.home-page #discoveries .section-title { margin-bottom: 1.4rem; }
 .home-page #papers .papers-index-link {
   margin-left: auto;
   color: var(--accent);
@@ -856,7 +856,7 @@ footer {
   .home-page .site-header-main { padding: 1.55rem 0 1rem; }
   .home-page .site-header-nav {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.15rem;
     padding: 0.55rem 0 0.7rem;
   }
@@ -889,21 +889,21 @@ footer {
   .home-page .mobile-explore a:focus-visible { color: var(--accent); text-decoration: none; }
   .home-page .mobile-explore a[aria-current="page"] { color: var(--accent); }
   .home-page .mobile-explore i { color: var(--accent); font-size: 0.7rem; }
-  .home-page .container > #software { padding-top: 1.2rem; }
+  .home-page .container > #code { padding-top: 1.2rem; }
   .home-page .container > #papers,
-  .home-page .container > #achievements { padding-top: 1.8rem; }
+  .home-page .container > #discoveries { padding-top: 1.8rem; }
   .home-page .container > section + section { margin-top: 0; }
   .home-page .container > section { padding-top: 1.2rem; padding-bottom: 1.4rem; }
   .home-page .software-item { padding: 1rem 1.1rem; }
   .home-page .software-links { gap: 0.35rem 0.85rem; }
   .home-page .unlocked-grid { grid-template-columns: 1fr; }
   .home-page .unlocked-column { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
-  .home-page #achievements .discovery-main { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.55rem 0.8rem; }
-  .home-page #achievements .paper-main { min-width: 0; width: 100%; }
-  .home-page #achievements .discovery-info { flex: 1 1 18rem; min-width: 0; }
-  .home-page #achievements .discovery-links { width: auto; margin: 0 0 0 auto; justify-content: flex-start; flex-wrap: wrap; }
-  .home-page #achievements .achievement-title-row { align-items: flex-start; column-gap: 0.5rem; }
-  .home-page #achievements .achievement-type-icon { margin-top: 0.35rem; }
+  .home-page #discoveries .discovery-main { display: flex; flex-direction: row; flex-wrap: wrap; align-items: center; gap: 0.55rem 0.8rem; }
+  .home-page #discoveries .paper-main { min-width: 0; width: 100%; }
+  .home-page #discoveries .discovery-info { flex: 1 1 18rem; min-width: 0; }
+  .home-page #discoveries .discovery-links { width: auto; margin: 0 0 0 auto; justify-content: flex-start; flex-wrap: wrap; }
+  .home-page #discoveries .achievement-title-row { align-items: flex-start; column-gap: 0.5rem; }
+  .home-page #discoveries .achievement-type-icon { margin-top: 0.35rem; }
   .home-page .site-footer { margin-top: 2rem; padding-top: 2.25rem; }
   .home-page .footer-top { grid-template-columns: 1fr; justify-items: center; gap: 1.5rem; text-align: center; }
   .home-page .footer-about { display: flex; flex-direction: column; align-items: center; }
@@ -916,7 +916,7 @@ footer {
   .container { padding-right: 1rem; padding-left: 1rem; }
   .home-page .site-header-inner,
   .home-page .footer-inner { padding-right: 1rem; padding-left: 1rem; }
-  .home-page .site-header-nav > a { font-size: 0.68rem; }
+  .home-page .site-header-nav > a { font-size: 0.62rem; }
   .home-page #papers .publication { grid-template-columns: 1.2rem minmax(0, 1fr); gap: 0.35rem 0.65rem; padding: 0.75rem 0; }
   .home-page #papers .publication .paper-icon { grid-row: 1 / span 2; align-self: start; margin-top: 0.3rem; }
   .home-page #papers .publication .paper-main { grid-column: 2; grid-row: 1; }

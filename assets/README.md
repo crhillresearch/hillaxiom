@@ -6,3 +6,7 @@
 - `zev_klagsbrun.jpg` was provided by the site owner via a Google image thumbnail URL.
 - `alvaro_lozano_robledo.jpg` was provided by the site owner via Álvaro Lozano-Robledo’s GitHub avatar: https://avatars.githubusercontent.com/u/102044869?v=4
 - `michael_stoll.png` is from the Bavarian Academy of Sciences and Humanities profile: https://badw.de/akademie/beschaeftigte/view/4611/BADWPersonDetailsPartial?cHash=3c75fb5c7d5f1fa820dcfb6790c7e70b
+- `tom_fisher.jpg` is from his University of Cambridge profile: https://www.maths.cam.ac.uk/person/taf1000
+- `matija_kazalicki.jpg` is from his personal University of Zagreb page: https://web.math.pmf.unizg.hr/~mkazal/
+- `francois_morain.jpg` is from his École Polytechnique page: https://www.lix.polytechnique.fr/Labo/Francois.Morain/index.html
+- `leopoldo_kulesz.png` is from an interview with the mathematician and publisher: https://www.amovillacrespo.com.ar/post/manual-de-idish

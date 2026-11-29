@@ -736,8 +736,10 @@ footer {
 .home-page .achievement-tag.problem-solved { border-color: rgba(117, 191, 255, 0.45); background: rgba(117, 191, 255, 0.1); color: #75bfff; }
 .home-page .paper-group .paper,
 .home-page .unlocked-group .paper { border-bottom: 1px solid var(--border); }
+.home-page .unlocked-group .paper:first-child { padding-top: 0; }
 .home-page .paper-group .paper:last-child,
 .home-page .unlocked-group .paper:last-child { border-bottom: 0; }
+.home-page #discoveries .unlocked-group .paper:last-child { padding-bottom: 0; }
 .home-page #code .section-title,
 .home-page #papers .section-title,
 .home-page #discoveries .section-title { margin-bottom: 1.4rem; }
@@ -758,6 +760,7 @@ footer {
   gap: 0.8rem;
   padding: 0.7rem 0.2rem;
 }
+.home-page #papers .publication:first-child { padding-top: 0; }
 .home-page #papers .publication .paper-icon { margin-top: 0; }
 .home-page #papers .publication .paper-main { min-width: 0; }
 .home-page #papers .publication-meta {

@@ -25,7 +25,6 @@
       <a href="index.html#papers">Papers</a>
       <div class="site-header-nav-secondary">
         <a href="leaderboard.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-        <a href="tools/"><i class="fa-solid fa-wrench" aria-hidden="true"></i> Tools</a>
         <a href="resources.html" aria-current="page"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
       </div>
     </nav>
@@ -35,15 +34,50 @@
 <div class="container">
   <nav class="mobile-explore" aria-label="More pages">
     <a href="leaderboard.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-    <a href="tools/"><i class="fa-solid fa-wrench" aria-hidden="true"></i> Tools</a>
     <a href="resources.html" aria-current="page"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
   </nav>
+
+  <section class="resource-section" aria-labelledby="record-tables">
+    <h2 class="section-title" id="record-tables">Record Tables</h2>
+    <div class="resource-list">
+      <article class="resource-row">
+        <div class="resource-content">
+          <h3><a href="https://elliptic-rank.icarm.cloud">Elliptic Curve Rank Leaderboard</a></h3>
+          <p>Computational records for elliptic-curve rank over ℚ.</p>
+        </div>
+      </article>
+      <article class="resource-row">
+        <div class="resource-content">
+          <h3><a href="https://web.math.pmf.unizg.hr/~duje/tors/tors.html">Rank by Prescribed Torsion</a></h3>
+          <p>Best known elliptic-curve ranks over ℚ for each torsion group.</p>
+        </div>
+      </article>
+      <article class="resource-row">
+        <div class="resource-content">
+          <h3><a href="https://web.math.pmf.unizg.hr/~duje/tors/generic.html">Infinite Families by Torsion</a></h3>
+          <p>Rank records over ℚ(t) and in infinite families over ℚ.</p>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <section class="resource-section" aria-labelledby="open-problem-sources">
     <h2 class="section-title" id="open-problem-sources">Open Problems</h2>
     <div class="resource-list">
+      <article class="resource-row has-browse-link">
+        <div class="resource-content">
+          <h3><a href="https://web.math.pmf.unizg.hr/~duje/pdf/open2.pdf">Diophantine m-tuples and Elliptic Curves</a></h3>
+          <p>Open problems compiled by Andrej Dujella.</p>
+        </div>
+        <a class="problem-browse-link" href="problems.html" aria-label="Browse the unsolved problems grouped by interest" title="Browse the unsolved problems grouped by interest"><i class="fa-solid fa-list-ul" aria-hidden="true"></i></a>
+      </article>
       <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></div>
+        <div class="resource-content">
+          <h3><a href="https://rstation.ai/problems/diophantine_septuple/task">Rational Diophantine Septuple</a></h3>
+          <p>Find seven distinct nonzero rationals whose pairwise products plus one are rational squares.</p>
+        </div>
+      </article>
+      <article class="resource-row">
         <div class="resource-content">
           <h3>Rational Points</h3>
           <p>Michael Stoll’s rational-points workshop problem lists.</p>
@@ -57,70 +91,16 @@
         </div>
       </article>
       <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-superscript" aria-hidden="true"></i></div>
         <div class="resource-content">
-          <h3>Rational Diophantine Septuple</h3>
-          <p>Find seven distinct nonzero rationals whose pairwise products plus one are rational squares.</p>
-        </div>
-        <a class="resource-open" href="https://rstation.ai/problems/diophantine_septuple/task" aria-label="Open the Rational Diophantine Septuple task on rStation">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
-      </article>
-      <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-infinity" aria-hidden="true"></i></div>
-        <div class="resource-content">
-          <h3>Diophantine m-tuples and Elliptic Curves</h3>
-          <p>Open problems compiled by Andrej Dujella. <a href="problems.html">Browse the unsolved problems grouped by interest</a>.</p>
-        </div>
-        <a class="resource-open" href="https://web.math.pmf.unizg.hr/~duje/pdf/open2.pdf" aria-label="Open Dujella’s Diophantine problems">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
-      </article>
-      <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
-        <div class="resource-content">
-          <h3>UnsolvedMath</h3>
+          <h3><a href="https://www.unsolvedmath.com/">UnsolvedMath</a></h3>
           <p>A broader directory of unsolved mathematics problems.</p>
         </div>
-        <a class="resource-open" href="https://www.unsolvedmath.com/" aria-label="Open UnsolvedMath">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
-      </article>
-    </div>
-  </section>
-
-  <section class="resource-section" aria-labelledby="record-tables">
-    <h2 class="section-title" id="record-tables">Record Tables</h2>
-    <div class="resource-list">
-      <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
-        <div class="resource-content">
-          <h3>Elliptic Curve Rank Leaderboard</h3>
-          <p>Computational records for elliptic-curve rank over ℚ.</p>
-        </div>
-        <a class="resource-open" href="https://elliptic-rank.icarm.cloud" aria-label="Open the ICARM Elliptic Curve Rank Leaderboard">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
       </article>
       <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-code-branch" aria-hidden="true"></i></div>
         <div class="resource-content">
-          <h3>Rank by Prescribed Torsion</h3>
-          <p>Best known elliptic-curve ranks over ℚ for each torsion group.</p>
+          <h3><a href="https://lefttosolve.com/">Left to Solve</a></h3>
+          <p>A collection of open math problems with Lean 4 formalizations and attempts by AI agents.</p>
         </div>
-        <a class="resource-open" href="https://web.math.pmf.unizg.hr/~duje/tors/tors.html" aria-label="Open Dujella’s rank table for prescribed torsion">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
-      </article>
-      <article class="resource-row">
-        <div class="resource-icon"><i class="fa-solid fa-infinity" aria-hidden="true"></i></div>
-        <div class="resource-content">
-          <h3>Infinite Families by Torsion</h3>
-          <p>Rank records over ℚ(t) and in infinite families over ℚ.</p>
-        </div>
-        <a class="resource-open" href="https://web.math.pmf.unizg.hr/~duje/tors/generic.html" aria-label="Open Dujella’s infinite-family tables">
-          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-        </a>
       </article>
     </div>
   </section>
@@ -134,7 +114,7 @@
           <h3>Andrej Dujella</h3>
           <p class="reference-affiliation">Professor of Mathematics · University of Zagreb</p>
           <p>Studies Diophantine equations and elliptic curves; maintains the rank and torsion record tables.</p>
-          <div class="reference-links"><a href="https://web.math.pmf.unizg.hr/~duje/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://github.com/dujella" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/dujella1" target="_blank" rel="noopener noreferrer">X @dujella1</a></div>
+          <div class="reference-links"><a href="https://web.math.pmf.unizg.hr/~duje/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://github.com/dujella" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a href="https://x.com/dujella1" target="_blank" rel="noopener noreferrer" aria-label="X @dujella1"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> @dujella1</a></div>
         </div>
       </article>
       <article class="reference-profile">
@@ -152,7 +132,7 @@
           <h3>Zev Klagsbrun</h3>
           <p class="reference-affiliation">Research staff · Center for Communications Research, La Jolla</p>
           <p>Studies elliptic curves and Selmer groups; with Noam Elkies, discovered a record high-rank curve.</p>
-          <div class="reference-links"><a href="https://github.com/zevklagsbrun" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://mathoverflow.net/users/zev-klagsbrun" target="_blank" rel="noopener noreferrer">MathOverflow</a></div>
+          <div class="reference-links"><a href="https://github.com/zevklagsbrun" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a href="https://mathoverflow.net/users/zev-klagsbrun" target="_blank" rel="noopener noreferrer">MathOverflow</a></div>
         </div>
       </article>
       <article class="reference-profile">
@@ -170,7 +150,7 @@
           <h3>Michael Stoll</h3>
           <p class="reference-affiliation">Professor of Computer Algebra · University of Bayreuth</p>
           <p>Works in computational arithmetic geometry and organizes the Rational Points workshops.</p>
-          <div class="reference-links"><a href="https://www.mathe2.uni-bayreuth.de/stoll/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://github.com/MichaelStollBayreuth" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+          <div class="reference-links"><a href="https://www.mathe2.uni-bayreuth.de/stoll/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://github.com/MichaelStollBayreuth" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
         </div>
       </article>
       <article class="reference-profile">
@@ -179,7 +159,7 @@
           <h3>Álvaro Lozano-Robledo</h3>
           <p class="reference-affiliation">Professor of Mathematics · University of Connecticut</p>
           <p>Studies arithmetic geometry and elliptic curves, and shares mathematics courses and videos online.</p>
-          <div class="reference-links"><a href="https://alozanoroble.github.io/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://www.youtube.com/@mathandcobb" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://github.com/alozanoroble" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/mathandcobb" target="_blank" rel="noopener noreferrer">X @mathandcobb</a></div>
+          <div class="reference-links"><a href="https://alozanoroble.github.io/" target="_blank" rel="noopener noreferrer">Website</a><a href="https://www.youtube.com/@mathandcobb" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-youtube" aria-hidden="true"></i> YouTube</a><a href="https://github.com/alozanoroble" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a href="https://x.com/mathandcobb" target="_blank" rel="noopener noreferrer" aria-label="X @mathandcobb"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> @mathandcobb</a></div>
         </div>
       </article>
       <article class="reference-profile">
@@ -188,7 +168,7 @@
           <h3>Maksym Voznyy</h3>
           <p class="reference-affiliation">Department of Technology · Stephen Leacock Collegiate Institute (TDSB)</p>
           <p>Researches high-rank elliptic curves and has contributed records for several torsion groups.</p>
-          <div class="reference-links"><a href="https://arxiv.org/a/voznyy_m_1.html" target="_blank" rel="noopener noreferrer">Papers</a><a href="https://github.com/MagmaHacks" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://x.com/DrVoznyy" target="_blank" rel="noopener noreferrer">X @DrVoznyy</a></div>
+          <div class="reference-links"><a href="https://arxiv.org/a/voznyy_m_1.html" target="_blank" rel="noopener noreferrer">Papers</a><a href="https://github.com/MagmaHacks" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a href="https://x.com/DrVoznyy" target="_blank" rel="noopener noreferrer" aria-label="X @DrVoznyy"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> @DrVoznyy</a></div>
         </div>
       </article>
       <article class="reference-profile">
@@ -197,7 +177,7 @@
           <h3>Samuel Li</h3>
           <p class="reference-affiliation">Staff Modeling Engineer · Samsung Semiconductor</p>
           <p>Builds scientific computing tools and mathematical visualizations; has contributed high-rank elliptic-curve records.</p>
-          <div class="reference-links"><a href="https://samuelj.li/projects/" target="_blank" rel="noopener noreferrer">Projects</a><a href="https://github.com/wgxli" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+          <div class="reference-links"><a href="https://samuelj.li/projects/" target="_blank" rel="noopener noreferrer">Projects</a><a href="https://github.com/wgxli" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a></div>
         </div>
       </article>
       <article class="reference-profile">

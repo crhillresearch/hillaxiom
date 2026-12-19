@@ -137,6 +137,13 @@
     border: 1px solid var(--border);
   }
 
+  .score-avatar-naskrecki { object-position: center 23%; }
+
+  .score-avatar-peral {
+    display: block;
+    background: url('../assets/juan_carlos_peral.jpg') 23% 10% / 250% no-repeat;
+  }
+
   .score-initials {
     display: grid;
     place-items: center;
@@ -440,6 +447,7 @@
   }
 
   .leaderboard-footer > .footer-inner > .data-source-note { margin-bottom: 1.2rem; }
+  .leaderboard-footer > .footer-inner > .data-source-note:first-child { margin-bottom: 0.4rem; }
 
   .record-color-key {
     display: flex;

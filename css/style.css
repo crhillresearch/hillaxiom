@@ -71,7 +71,6 @@ section { padding: 35px 0 45px; border-bottom: 1px solid var(--line); }
 .link-row { display: flex; flex-wrap: wrap; gap: 15px; font-size: 13px; font-weight: 600; }
 .link-row a { color: var(--lime); }
 .link-row a:hover { text-decoration: underline; }
-.research-links { margin-top: 20px; }
 .leaderboard-panel { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px; border: 1px solid var(--line); background: var(--panel); border-radius: 8px; }
 .leaderboard-person { display: flex; align-items: center; gap: 13px; }
 .leaderboard-person img { object-fit: cover; border-radius: 50%; }

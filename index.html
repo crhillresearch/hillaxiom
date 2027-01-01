@@ -1,193 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>C. R. Hill &middot; hillaxiom</title>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<!--link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css"-->
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212529">
+  <meta name="description" content="Research, software, and elliptic curve results by C. R. Hill.">
+  <title>Independent research &middot; hillaxiom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="home-page">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <nav aria-label="Primary navigation">
+      <a href="index.html" aria-current="page"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Home</span></a>
+<a href="leaderboard.html"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>Leaderboard</span></a>
+<a href="projects.html"><i class="fa-solid fa-code" aria-hidden="true"></i><span>Projects</span></a>
+<a href="research.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>Research</span></a>
+<a href="results.html"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i><span>Results</span></a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a href="questions.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span>Questions</span></a>
 
-<header class="site-header">
-  <div class="site-header-inner">
-    <div class="site-header-main">
-      <span class="site-header-kicker">C. R. Hill / Independent research</span>
-      <h1><a class="site-header-brand" href="index.html">hillaxiom</a></h1>
-    </div>
-    <nav class="site-header-nav" aria-label="Primary">
-      <a href="#about">About</a>
-      <a href="#code">Code</a>
-      <a href="#discoveries">Discoveries</a>
-      <a href="#papers">Papers</a>
-      <div class="site-header-nav-secondary">
-        <a href="leaderboard.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-        <a href="resources.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
-      </div>
     </nav>
-  </div>
-</header>
-
-<div class="container">
-  <nav class="mobile-explore" aria-label="More pages">
-    <a href="leaderboard.html"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-    <a href="resources.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
-  </nav>
-
-  <!-- code -->
-  <section id="code">
-    <h2 class="section-title">Code</h2>
-
-    <div class="software-grid">
-
-      <div class="software-item">
-        <div class="software-head">
-          <a href="https://rankhunter.net">Rank Hunter</a>
-          <span class="version-bubble">v0.9.2</span>
-          <a class="version-bubble dev-bubble" href="https://github.com/crhillresearch/rank-hunter/tree/dev/0.10.x" aria-label="Development branch dev/0.10.x">
-            <i class="fa-solid fa-code-branch" aria-hidden="true"></i> dev/0.10.x
-          </a>
-        </div>
-        <p class="software-desc">Open-source computational search platform for discovering and rigorously studying high-rank elliptic curves.</p>
-        <div class="software-links">
-          <a href="https://github.com/crhillresearch/rank-hunter/"><i class="fa-brands fa-github"></i> source</a>
-          <a href="https://github.com/crhillresearch/rh-plugins/"><i class="fa-brands fa-github"></i> plugins</a>
-          <a href="https://docs.rankhunter.net"><i class="fa-solid fa-book"></i> docs</a>
-          <a href="https://rankhunter.net"><i class="fa-solid fa-up-right-from-square"></i> rankhunter.net</a>
-        </div>
+  </aside>
+  <main id="main" class="main home-main">
+    <header class="hero">
+      <div>
+        <h1>hill<span>axiom</span></h1>
+        <p class="eyebrow"><span></span> C. R. Hill / Independent Research</p>
       </div>
-
-      <div class="software-item">
-        <div class="software-head">
-          <h3 class="software-name">Lava</h3>
-          <span class="software-status-badge">In development</span>
-        </div>
-        <p class="software-desc">Native C++ computer algebra system for exact mathematics, with an interactive scripting environment.</p>
+      <div class="hero-socials">
+        <a href="https://x.com/crhillresearch" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        <a href="https://github.com/crhillresearch" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://orcid.org/0009-0001-0580-3561" target="_blank" rel="noopener noreferrer" aria-label="ORCID"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a>
       </div>
-
-    </div>
-
-  </section>
-
-  <!-- discoveries -->
-  <section id="discoveries">
-    <h2 class="section-title">Discoveries <a class="section-index-link" href="https://github.com/crhillresearch/rank-ledger" target="_blank" rel="noopener noreferrer">Browse all discoveries <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></h2>
-
-    <div class="unlocked-group achievements-list">
-        <article class="paper">
-          <div class="paper-main discovery-main">
-            <div class="discovery-info">
-              <div class="achievement-title-row"><i class="fa-solid fa-infinity achievement-type-icon" aria-hidden="true"></i><h3 class="paper-title">Infinite families with ℤ/2ℤ torsion</h3></div>
-              <p class="discovery-date"><span class="discovery-rank-badge" aria-label="Exact function-field rank 12">rk = 12</span><span class="achievement-tag record-tied">Tied</span><span aria-hidden="true">&middot;</span><time datetime="2026-12-19">December 19, 2026</time></p>
-            </div>
-            <div class="paper-links discovery-links">
-              <a href="https://github.com/crhillresearch/rank-ledger/tree/main/c2-rank-12-genus-one-families" target="_blank" rel="noopener noreferrer">
-                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                Proof
-              </a>
-            </div>
-          </div>
+    </header><section><div class="section-heading"><div><h2>Latest results</h2><p>High-rank elliptic curve families and related results.</p></div><a class="section-link" href="results.html">All results <span aria-hidden="true">↗</span></a></div><div class="result-grid">
+        <article class="result-card listed">
+          <div class="result-top"><span>Infinite families</span><span class="result-status"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Listed record</span></div>
+          <div class="rank" aria-label="Rank at least 12"><span>≥</span>12</div>
+          <h3>ℤ/2ℤ torsion</h3>
+          <p class="result-description">Seven genus-one constructions; exact function-field rank 12.</p>
+          <div class="result-bottom"><time datetime="2026-12-19">Dec 19, 2026</time><div><a href="https://github.com/crhillresearch/rank-ledger/tree/main/c2-rank-12-genus-one-families" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
         </article>
+        <article class="result-card muted">
+          <div class="result-top"><span>Generic families</span><span class="result-status"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Former record</span></div>
+          <div class="rank" aria-label="Rank exactly 7"><span>=</span>7</div>
+          <h3>ℤ/3ℤ torsion</h3>
+          <p class="result-description">Fourteen parameterizations; exact generic rank 7.</p>
+          <div class="result-bottom"><time datetime="2026-12-16">Dec 16, 2026</time><div><a href="https://github.com/crhillresearch/rank-ledger/tree/main/c3-rank-7-rational-families" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
+        </article>
+        <article class="result-card muted">
+          <div class="result-top"><span>Generic families</span><span class="result-status"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Former record</span></div>
+          <div class="rank" aria-label="Rank at least 18"><span>≥</span>18</div>
+          <h3>Trivial torsion</h3>
+          <p class="result-description">Two rational base changes of a rank-17 K3 fibration.</p>
+          <div class="result-bottom"><time datetime="2026-11-11">Nov 11, 2026</time><div><a href="papers/two-rational-rank-18-families.html" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://github.com/crhillresearch/rank-ledger/tree/main/generic-rank18-trivial-torsion" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
+        </article>
+        <article class="result-card muted">
+          <div class="result-top"><span>Infinite family</span><span class="result-status"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Former record</span></div>
+          <div class="rank" aria-label="Rank at least 6"><span>≥</span>6</div>
+          <h3>ℤ/4ℤ torsion</h3>
+          <p class="result-description">Degree-six S3 splitting cover of the Elkies–Klagsbrun surface.</p>
+          <div class="result-bottom"><time datetime="2026-11-06">Nov 6, 2026</time><div><a href="https://github.com/crhillresearch/rank-ledger/tree/main/c4-rank-6-s3-genus-one-family" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
+        </article>
+        <article class="result-card muted">
+          <div class="result-top"><span>Infinite family</span><span class="result-status"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Former record</span></div>
+          <div class="rank" aria-label="Rank at least 11"><span>≥</span>11</div>
+          <h3>ℤ/2ℤ torsion</h3>
+          <p class="result-description">Two quadratic covers of a K3 family with nine sections.</p>
+          <div class="result-bottom"><time datetime="2026-11-03">Nov 3, 2026</time><div><a href="https://github.com/crhillresearch/rank-ledger/tree/main/c2-rank-11-genus-one-family" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
+        </article>
+        <article class="result-card muted">
+          <div class="result-top"><span>Infinite family</span><span class="result-status"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Former record</span></div>
+          <div class="rank" aria-label="Rank at least 19"><span>≥</span>19</div>
+          <h3>Trivial torsion</h3>
+          <p class="result-description">Two quadratic covers of a rank-17 elliptic surface.</p>
+          <div class="result-bottom"><time datetime="2026-10-24">Oct 24, 2026</time><div><a href="papers/k3-19-sections.html" target="_blank" rel="noopener noreferrer">Paper ↗</a><a href="https://github.com/crhillresearch/rank-ledger/tree/main/rank-19-genus-one-base-change" target="_blank" rel="noopener noreferrer">Proof ↗</a></div></div>
+        </article>
+      </div><div class="legend"><span><b class="swatch"></b> Current listed record</span><span><b class="swatch subdued"></b> Earlier or unlisted result</span></div></section><section><div class="section-heading"><div><h2>Featured research</h2><p>Recent papers and publications.</p></div><a class="section-link" href="research.html">All research <span aria-hidden="true">↗</span></a></div><div class="paper-grid"><article class="paper-card"><div class="paper-meta">NOV 11, 2026 <span class="paper-page-count">· 3 pages</span></div><h3><a href="papers/two-rational-rank-18-families.html">Two Rational Families of Elliptic Curves with Trivial Torsion and Generic Rank at Least Eighteen</a></h3><div class="paper-footer"><a href="pdf/two-rational-rank-18-families.pdf">PDF <i class="fa-solid fa-file-pdf" aria-hidden="true"></i></a></div></article><article class="paper-card"><div class="paper-meta">OCT 24, 2026 <span class="paper-page-count">· 5 pages</span></div><h3><a href="papers/k3-19-sections.html">Nineteen Independent Sections from Two Quadratic Covers of an Elliptic K3 Surface</a></h3><div class="paper-footer"><a href="pdf/k3-19-sections.pdf">PDF <i class="fa-solid fa-file-pdf" aria-hidden="true"></i></a></div></article><article class="paper-card"><div class="paper-meta">SEP 12, 2026 <span class="paper-page-count">· 21 pages</span></div><h3><a href="papers/dmt-001.html">Regularity-Selected Generic Rank at Least Four in the Piezas Diophantine Sextuple</a></h3><div class="paper-footer"><a href="pdf/dmt-001.pdf">PDF <i class="fa-solid fa-file-pdf" aria-hidden="true"></i></a></div></article></div></section><section>
+      <div class="section-heading"><div><h2>Top 5</h2><p>Authors credited across the 45 torsion rank record slots.</p></div><a class="section-link" href="leaderboard.html">Full leaderboard <span aria-hidden="true">↗</span></a></div>
+      <div class="records-creditboard" aria-label="Authors credited on the 45 torsion rank records">
 
-    </div><!--/discoveries-list-->
-
-  </section>
-  <!-- papers -->
-  <section id="papers">
-    <h2 class="section-title">Papers <a class="section-index-link" href="papers/">Browse all papers <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></h2>
-
-    <div class="paper-group">
-      <!-- Two Rational Families -->
-      <article class="paper publication">
-        <i class="fa-regular fa-file-lines paper-icon" aria-hidden="true"></i>
-        <div class="paper-main">
-          <div class="publication-meta"><time datetime="2026-11-11">November 11, 2026</time><span aria-hidden="true">&middot;</span><span>3 pages</span></div>
-          <h3 class="paper-title"><a href="papers/two-rational-rank-18-families.html">Two Rational Families of Elliptic Curves with Trivial Torsion and Generic Rank at Least Eighteen</a></h3>
-        </div>
-        <div class="paper-links">
-          <a href="pdf/two-rational-rank-18-families.pdf" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-solid fa-file-pdf"></i>
-            PDF
-          </a>
-          <a href="papers/two-rational-rank-18-families.html" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-regular fa-file-code"></i>
-            HTML
-          </a>
-        </div>
-      </article>
-
-      <!-- Nineteen Independent Sections -->
-      <article class="paper publication">
-        <i class="fa-regular fa-file-lines paper-icon" aria-hidden="true"></i>
-        <div class="paper-main">
-          <div class="publication-meta"><time datetime="2026-10-24">October 24, 2026</time><span aria-hidden="true">&middot;</span><span>5 pages</span></div>
-          <h3 class="paper-title"><a href="papers/k3-19-sections.html">Nineteen Independent Sections from Two Quadratic Covers of an Elliptic K3 Surface</a></h3>
-        </div>
-        <div class="paper-links">
-          <a href="pdf/k3-19-sections.pdf" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-solid fa-file-pdf"></i>
-            PDF
-          </a>
-          <a href="papers/k3-19-sections.html" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-regular fa-file-code"></i>
-            HTML
-          </a>
-        </div>
-      </article>
-
-      <!-- Regularity-Selected Four-Rank Piezas Families -->
-      <article class="paper publication">
-        <i class="fa-regular fa-file-lines paper-icon" aria-hidden="true"></i>
-        <div class="paper-main">
-          <div class="publication-meta"><time datetime="2026-09-12">September 12, 2026</time><span aria-hidden="true">&middot;</span><span>21 pages</span></div>
-          <h3 class="paper-title"><a href="papers/dmt-001.html">Regularity-Selected Generic Rank at Least Four in the Piezas Diophantine Sextuple</a></h3>
-        </div>
-        <div class="paper-links">
-          <a href="pdf/dmt-001.pdf" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-solid fa-file-pdf"></i>
-            PDF
-          </a>
-          <a href="papers/dmt-001.html" target="_blank" rel="noopener" class="paper-link">
-            <i class="fa-regular fa-file-code"></i>
-            HTML
-          </a>
-        </div>
-      </article>
-
-    </div><!--/group-->
-
-  </section><!--/papers-->
-</div>
-
-<footer class="site-footer" id="about">
-  <div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-about">
-        <p class="footer-name">C. R. Hill</p>
-        <p class="footer-bio">
-          Independent researcher working on relational primacy &mdash; the mathematics
-          and physics that follow when relations, rather than objects, are taken as
-          the primitive. My current work spans relational stability theory and the
-          computational study of high-rank elliptic curves.
-        </p>
-        <nav class="footer-socials" aria-label="C. R. Hill social links">
-          <a href="https://orcid.org/0009-0001-0580-3561" aria-label="ORCiD"><i class="fab fa-orcid" aria-hidden="true"></i></a>
-          <a href="https://x.com/crhillresearch" aria-label="X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
-          <a href="https://github.com/crhillresearch" aria-label="GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-        </nav>
+          <div class="records-scorebar" aria-label="Rank records credited to Najman">
+            <div class="score-profile" aria-label="Najman, rank 1"><span class="score-photo-wrap"><img class="score-avatar" src="assets/filip_najman.jpg" alt=""><span class="score-rank-badge">#1</span></span><span class="score-name"><span>Najman</span><small class="score-affiliation">University of Zagreb</small></span></div>
+            <div class="score-item" aria-label="Individual Curve: 5 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>5<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Infinite Family: 8 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>8<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Total: 17 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>17<span>/45</span></strong></div>
+          </div>
+          <div class="records-scorebar" aria-label="Rank records credited to Naskrecki">
+            <div class="score-profile" aria-label="Naskrecki, rank 2"><span class="score-photo-wrap"><img class="score-avatar score-avatar-naskrecki" src="assets/bartosz_naskrecki.jpg" alt=""><span class="score-rank-badge">#2</span></span><span class="score-name"><span>Naskrecki</span><small class="score-affiliation">Adam Mickiewicz University</small></span></div>
+            <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Parametric Family: 6 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>6<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Infinite Family: 9 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>9<span>/15</span></strong></div>
+            <div class="score-item" aria-label="Total: 15 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>15<span>/45</span></strong></div>
+          </div>
+      <div class="records-scorebar" aria-label="Rank records credited to Andrej Dujella">
+        <div class="score-profile" aria-label="Andrej Dujella, rank 3"><span class="score-photo-wrap"><img class="score-avatar" src="assets/andrej_dujella.jpg" alt=""><span class="score-rank-badge">#3</span></span><span class="score-name"><span>Andrej Dujella</span><small class="score-affiliation">University of Zagreb</small></span></div>
+        <div class="score-item" aria-label="Individual Curve: 5 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>5<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Infinite Family: 3 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>3<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Total: 12 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>12<span>/45</span></strong></div>
       </div>
-      <div class="footer-photo">
-        <img src="assets/c_hill.jpg" alt="Portrait of C. R. Hill" />
+      <div class="records-scorebar" aria-label="Rank records credited to Juan Carlos Peral">
+        <div class="score-profile" aria-label="Juan Carlos Peral, rank 4"><span class="score-photo-wrap"><span class="score-avatar score-avatar-peral" aria-hidden="true"></span><span class="score-rank-badge">#4</span></span><span class="score-name"><span>Juan Carlos Peral</span><small class="score-affiliation">University of the Basque Country</small></span></div>
+        <div class="score-item" aria-label="Individual Curve: 2 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>2<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Infinite Family: 3 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>3<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Total: 9 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>9<span>/45</span></strong></div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 C. R. Hill</span>
-    </div>
-  </div>
-</footer>
-
+      <div class="records-scorebar" aria-label="Rank records credited to Noam Elkies">
+        <div class="score-profile" aria-label="Noam Elkies, rank 5"><span class="score-photo-wrap"><img class="score-avatar" src="assets/noam_elkies.jpg" alt=""><span class="score-rank-badge">#5</span></span><span class="score-name"><span>Noam Elkies</span><small class="score-affiliation">Harvard University</small></span></div>
+        <div class="score-item" aria-label="Individual Curve: 7 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>7<span>/15</span></strong></div>
+        <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
+        <div class="score-item score-zero" aria-label="Infinite Family: 0 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>0<span>/15</span></strong></div>
+        <div class="score-item" aria-label="Total: 7 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>7<span>/45</span></strong></div>
+      </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

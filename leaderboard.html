@@ -1,79 +1,67 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Torsion Rank Records &middot; hillaxiom</title>
-<meta name="description" content="Elliptic-curve rank records over Q and Q(t) across the 15 rational torsion groups.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/leaderboard.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212529">
+  <meta name="description" content="Research, software, and elliptic curve results by C. R. Hill.">
+  <title>Leaderboard · hillaxiom</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="home-page">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <nav aria-label="Primary navigation">
+      <a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Home</span></a>
+<a href="leaderboard.html" aria-current="page"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>Leaderboard</span></a>
+<a href="projects.html"><i class="fa-solid fa-code" aria-hidden="true"></i><span>Projects</span></a>
+<a href="research.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>Research</span></a>
+<a href="results.html"><i class="fa-solid fa-chart-simple" aria-hidden="true"></i><span>Results</span></a>
+      <span class="nav-divider" aria-hidden="true"></span>
+      <a href="questions.html"><i class="fa-solid fa-circle-question" aria-hidden="true"></i><span>Questions</span></a>
 
-<header class="site-header">
-  <div class="site-header-inner">
-    <div class="site-header-main">
-      <span class="site-header-kicker">C. R. Hill / Independent research</span>
-      <h1><a class="site-header-brand" href="index.html">hillaxiom</a><span class="site-header-page-title"><span aria-hidden="true">⫽</span> Leaderboard</span></h1>
-    </div>
-    <nav class="site-header-nav" aria-label="Primary">
-      <a href="index.html#about">About</a>
-      <a href="index.html#code">Code</a>
-      <a href="index.html#discoveries">Discoveries</a>
-      <a href="index.html#papers">Papers</a>
-      <div class="site-header-nav-secondary">
-        <a href="leaderboard.html" aria-current="page"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-        <a href="resources.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
-      </div>
     </nav>
-  </div>
-</header>
-
-<div class="container">
-  <nav class="mobile-explore" aria-label="More pages">
-    <a href="leaderboard.html" aria-current="page"><i class="fa-solid fa-star" aria-hidden="true"></i> Leaderboard</a>
-    <a href="resources.html"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Resources</a>
-  </nav>
-
-  <section id="records" aria-label="Elliptic-curve torsion rank records over Q and Q(t)">
-
-    <h2 class="section-title creditboard-title">Leaderboard</h2>
-
-    <div class="records-creditboard" aria-label="Authors credited on the 45 torsion rank records">
+  </aside>
+  <main id="main" class="main">
+    <header class="page-header"><h1>Leaderboard<span>.</span></h1><p>A reference for high-rank elliptic curves, parametric families and infinite families.</p></header>
+    <section>
+      <div class="section-heading"><div><h2>Author standings</h2></div></div>
+      <div class="records-creditboard" aria-label="Authors credited on the 45 torsion rank records">
 
           <div class="records-scorebar" aria-label="Rank records credited to Najman">
-            <div class="score-profile" aria-label="Najman, rank 1"><span class="score-photo-wrap"><img class="score-avatar" src="assets/filip_najman.jpg" alt=""><span class="score-rank-badge">#1</span></span><span>Najman</span></div>
+            <div class="score-profile" aria-label="Najman, rank 1"><span class="score-photo-wrap"><img class="score-avatar" src="assets/filip_najman.jpg" alt=""><span class="score-rank-badge">#1</span></span><span class="score-name"><span>Najman</span><small class="score-affiliation">University of Zagreb</small></span></div>
             <div class="score-item" aria-label="Individual Curve: 5 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>5<span>/15</span></strong></div>
             <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 8 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>8<span>/15</span></strong></div>
             <div class="score-item" aria-label="Total: 17 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>17<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Naskrecki">
-            <div class="score-profile" aria-label="Naskrecki, rank 2"><span class="score-photo-wrap"><img class="score-avatar score-avatar-naskrecki" src="assets/bartosz_naskrecki.jpg" alt=""><span class="score-rank-badge">#2</span></span><span>Naskrecki</span></div>
+            <div class="score-profile" aria-label="Naskrecki, rank 2"><span class="score-photo-wrap"><img class="score-avatar score-avatar-naskrecki" src="assets/bartosz_naskrecki.jpg" alt=""><span class="score-rank-badge">#2</span></span><span class="score-name"><span>Naskrecki</span><small class="score-affiliation">Adam Mickiewicz University</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Parametric Family: 6 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>6<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 9 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>9<span>/15</span></strong></div>
             <div class="score-item" aria-label="Total: 15 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>15<span>/45</span></strong></div>
           </div>
       <div class="records-scorebar" aria-label="Rank records credited to Andrej Dujella">
-        <div class="score-profile" aria-label="Andrej Dujella, rank 3"><span class="score-photo-wrap"><img class="score-avatar" src="assets/andrej_dujella.jpg" alt=""><span class="score-rank-badge">#3</span></span><span>Andrej Dujella</span></div>
+        <div class="score-profile" aria-label="Andrej Dujella, rank 3"><span class="score-photo-wrap"><img class="score-avatar" src="assets/andrej_dujella.jpg" alt=""><span class="score-rank-badge">#3</span></span><span class="score-name"><span>Andrej Dujella</span><small class="score-affiliation">University of Zagreb</small></span></div>
         <div class="score-item" aria-label="Individual Curve: 5 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>5<span>/15</span></strong></div>
         <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
         <div class="score-item" aria-label="Infinite Family: 3 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>3<span>/15</span></strong></div>
         <div class="score-item" aria-label="Total: 12 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>12<span>/45</span></strong></div>
       </div>
       <div class="records-scorebar" aria-label="Rank records credited to Juan Carlos Peral">
-        <div class="score-profile" aria-label="Juan Carlos Peral, rank 4"><span class="score-photo-wrap"><span class="score-avatar score-avatar-peral" aria-hidden="true"></span><span class="score-rank-badge">#4</span></span><span>Juan Carlos Peral</span></div>
+        <div class="score-profile" aria-label="Juan Carlos Peral, rank 4"><span class="score-photo-wrap"><span class="score-avatar score-avatar-peral" aria-hidden="true"></span><span class="score-rank-badge">#4</span></span><span class="score-name"><span>Juan Carlos Peral</span><small class="score-affiliation">University of the Basque Country</small></span></div>
         <div class="score-item" aria-label="Individual Curve: 2 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>2<span>/15</span></strong></div>
         <div class="score-item" aria-label="Parametric Family: 4 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>4<span>/15</span></strong></div>
         <div class="score-item" aria-label="Infinite Family: 3 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>3<span>/15</span></strong></div>
         <div class="score-item" aria-label="Total: 9 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>9<span>/45</span></strong></div>
       </div>
       <div class="records-scorebar" aria-label="Rank records credited to Noam Elkies">
-        <div class="score-profile" aria-label="Noam Elkies, rank 5"><span class="score-photo-wrap"><img class="score-avatar" src="assets/noam_elkies.jpg" alt=""><span class="score-rank-badge">#5</span></span><span>Noam Elkies</span></div>
+        <div class="score-profile" aria-label="Noam Elkies, rank 5"><span class="score-photo-wrap"><img class="score-avatar" src="assets/noam_elkies.jpg" alt=""><span class="score-rank-badge">#5</span></span><span class="score-name"><span>Noam Elkies</span><small class="score-affiliation">Harvard University</small></span></div>
         <div class="score-item" aria-label="Individual Curve: 7 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>7<span>/15</span></strong></div>
         <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
         <div class="score-item score-zero" aria-label="Infinite Family: 0 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>0<span>/15</span></strong></div>
@@ -111,7 +99,7 @@
             <div class="score-item" aria-label="Total: 6 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>6<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Fisher">
-            <div class="score-profile" aria-label="Fisher, rank 10"><span class="score-photo-wrap"><img class="score-avatar" src="assets/tom_fisher.jpg" alt="" loading="lazy"><span class="score-rank-badge">#10</span></span><span>Fisher</span></div>
+            <div class="score-profile" aria-label="Fisher, rank 10"><span class="score-photo-wrap"><img class="score-avatar" src="assets/tom_fisher.jpg" alt="" loading="lazy"><span class="score-rank-badge">#10</span></span><span class="score-name"><span>Fisher</span><small class="score-affiliation">University of Cambridge</small></span></div>
             <div class="score-item" aria-label="Individual Curve: 4 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>4<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Infinite Family: 0 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>0<span>/15</span></strong></div>
@@ -160,7 +148,7 @@
             <div class="score-item" aria-label="Total: 3 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>3<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Kazalicki">
-            <div class="score-profile" aria-label="Kazalicki, rank 17"><span class="score-photo-wrap"><img class="score-avatar" src="assets/matija_kazalicki.jpg" alt="" loading="lazy"><span class="score-rank-badge">#17</span></span><span>Kazalicki</span></div>
+            <div class="score-profile" aria-label="Kazalicki, rank 17"><span class="score-photo-wrap"><img class="score-avatar" src="assets/matija_kazalicki.jpg" alt="" loading="lazy"><span class="score-rank-badge">#17</span></span><span class="score-name"><span>Kazalicki</span><small class="score-affiliation">University of Zagreb</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Parametric Family: 2 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>2<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
@@ -174,7 +162,7 @@
             <div class="score-item" aria-label="Total: 3 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>3<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Morain">
-            <div class="score-profile" aria-label="Morain, rank 19"><span class="score-photo-wrap"><img class="score-avatar" src="assets/francois_morain.jpg" alt="" loading="lazy"><span class="score-rank-badge">#19</span></span><span>Morain</span></div>
+            <div class="score-profile" aria-label="Morain, rank 19"><span class="score-photo-wrap"><img class="score-avatar" src="assets/francois_morain.jpg" alt="" loading="lazy"><span class="score-rank-badge">#19</span></span><span class="score-name"><span>Morain</span><small class="score-affiliation">École Polytechnique</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 3 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>3<span>/15</span></strong></div>
@@ -209,21 +197,21 @@
             <div class="score-item" aria-label="Total: 2 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>2<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Goins">
-            <div class="score-profile" aria-label="Goins, rank 24"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">G</span><span class="score-rank-badge">#24</span></span><span>Goins</span></div>
+            <div class="score-profile" aria-label="Goins, rank 24"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">G</span><span class="score-rank-badge">#24</span></span><span class="score-name"><span>Goins</span><small class="score-affiliation">Pomona College</small></span></div>
             <div class="score-item" aria-label="Individual Curve: 1 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>1<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
             <div class="score-item" aria-label="Total: 2 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>2<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Halbeisen">
-            <div class="score-profile" aria-label="Halbeisen, rank 25"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">H</span><span class="score-rank-badge">#25</span></span><span>Halbeisen</span></div>
+            <div class="score-profile" aria-label="Halbeisen, rank 25"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">H</span><span class="score-rank-badge">#25</span></span><span class="score-name"><span>Halbeisen</span><small class="score-affiliation">ETH Zürich</small></span></div>
             <div class="score-item" aria-label="Individual Curve: 1 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>1<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
             <div class="score-item" aria-label="Total: 2 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>2<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Hungerbühler">
-            <div class="score-profile" aria-label="Hungerbühler, rank 26"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">H</span><span class="score-rank-badge">#26</span></span><span>Hungerbühler</span></div>
+            <div class="score-profile" aria-label="Hungerbühler, rank 26"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">H</span><span class="score-rank-badge">#26</span></span><span class="score-name"><span>Hungerbühler</span><small class="score-affiliation">ETH Zürich</small></span></div>
             <div class="score-item" aria-label="Individual Curve: 1 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>1<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
@@ -405,14 +393,14 @@
             <div class="score-item" aria-label="Total: 1 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>1<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Gasull">
-            <div class="score-profile" aria-label="Gasull, rank 52"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">G</span><span class="score-rank-badge">#52</span></span><span>Gasull</span></div>
+            <div class="score-profile" aria-label="Gasull, rank 52"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">G</span><span class="score-rank-badge">#52</span></span><span class="score-name"><span>Gasull</span><small class="score-affiliation">Autonomous University of Barcelona</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
             <div class="score-item" aria-label="Total: 1 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>1<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Manosa">
-            <div class="score-profile" aria-label="Manosa, rank 53"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">M</span><span class="score-rank-badge">#53</span></span><span>Manosa</span></div>
+            <div class="score-profile" aria-label="Manosa, rank 53"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">M</span><span class="score-rank-badge">#53</span></span><span class="score-name"><span>Manosa</span><small class="score-affiliation">Polytechnic University of Catalonia</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
@@ -426,7 +414,7 @@
             <div class="score-item" aria-label="Total: 1 of 45 records"><i class="fa-solid fa-layer-group" aria-hidden="true"></i><span class="score-label">Total</span><strong>1<span>/45</span></strong></div>
           </div>
           <div class="records-scorebar" aria-label="Rank records credited to Xarles">
-            <div class="score-profile" aria-label="Xarles, rank 55"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">X</span><span class="score-rank-badge">#55</span></span><span>Xarles</span></div>
+            <div class="score-profile" aria-label="Xarles, rank 55"><span class="score-photo-wrap"><span class="score-avatar score-initials" aria-hidden="true">X</span><span class="score-rank-badge">#55</span></span><span class="score-name"><span>Xarles</span><small class="score-affiliation">Autonomous University of Barcelona</small></span></div>
             <div class="score-item score-zero" aria-label="Individual Curve: 0 of 15 records"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span class="score-label">Individual Curve</span><strong>0<span>/15</span></strong></div>
             <div class="score-item score-zero" aria-label="Parametric Family: 0 of 15 records"><i class="fa-solid fa-code-branch" aria-hidden="true"></i><span class="score-label">Parametric Family</span><strong>0<span>/15</span></strong></div>
             <div class="score-item" aria-label="Infinite Family: 1 of 15 records"><i class="fa-solid fa-infinity" aria-hidden="true"></i><span class="score-label">Infinite Family</span><strong>1<span>/15</span></strong></div>
@@ -436,10 +424,9 @@
       </details>
     </div>
     <p class="records-sub">55 credited authors across 45 record slots. Equal totals are ordered by individual-curve, parametric-family, then infinite-family credits.</p>
-
-    <h2 class="section-title record-grid-title">Torsion Rank Records</h2>
-
-    <div class="records-grid torsion-records-grid">
+    </section><section>
+      <div class="section-heading"><div><h2>Torsion rank records</h2></div></div>
+      <div class="records-grid torsion-records-grid">
 
       <!-- 0 -->
       <article class="record-card torsion-record-card">
@@ -546,46 +533,49 @@
         <div class="rank-block"><div class="rank-cell"><div class="rank-label"><i class="fa-solid fa-trophy rank-type-icon" aria-hidden="true"></i>Individual Curve</div><strong>&ge;3</strong><span class="rank-credit"><span>Connell (2000); Dujella (2000, 2001, 2006, 2008); Campbell–Goins (2003); Rathbun (2003, 2006, 2013, 2022); Dujella–Rathbun (2006); Flores–Jones–Rollick–Weigandt–Rathbun (2007); Fisher (2009); AttarBashi–Rathbun–Voznyy (2022); AttarBashi–Fisher–Rathbun–Voznyy (2022); AttarBashi–Fisher–Voznyy (2022); Najman (2026); Li (2026)</span></span></div><div class="rank-cell"><div class="rank-label"><i class="fa-solid fa-code-branch rank-type-icon" aria-hidden="true"></i>Parametric Family</div><strong>&ge;1</strong><span class="rank-credit"><span>Badesa (2026)</span></span></div><div class="rank-cell"><div class="rank-label"><i class="fa-solid fa-infinity rank-type-icon" aria-hidden="true"></i>Infinite Family</div><strong>&ge;1</strong><span class="rank-credit"><span>Atkin–Morain (1993); Kulesz (1998); Lecacheux (2002); Campbell–Goins (2003); Rabarison (2008); Badesa (2026); Naskrecki (2026); Najman (2026)</span></span></div></div>
       </article>
 
-    </div>
-
-    <h2 class="section-title record-grid-title">Other Records</h2>
-
-    <div class="records-grid torsion-records-grid other-records-grid" aria-label="Other mathematical records">
-      <article class="record-card torsion-record-card other-record-card">
-        <div class="record-index"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
-        <div class="record-head"><h3>Genus-2 Points</h3><p>most rational points on one curve</p></div>
-        <div class="rank-block">
-          <div class="rank-cell">
-            <strong>648</strong>
-            <span class="rank-credit"><span><a class="record-source" href="https://epoch.ai/frontiermath/open-problems/genus-2-rational-points" target="_blank" rel="noopener noreferrer">Epoch AI result <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span></span>
+    </div><p class="record-color-key"><span><i class="color-swatch listed" aria-hidden="true"></i> Publicly acknowledged or listed record</span><span><i class="color-swatch local" aria-hidden="true"></i> Local result with published proof</span></p>
+      <p class="data-source-note">Torsion rank records are compiled from Andrej Dujella’s <a href="https://dujella.github.io/tors/tors.html" target="_blank" rel="noopener noreferrer">elliptic-curve rank table <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a> and <a href="https://dujella.github.io/tors/generic.html" target="_blank" rel="noopener noreferrer">generic torsion tables <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>.</p>
+    </section><section>
+      <div class="section-heading"><div><h2>Other records</h2></div></div>
+      <div class="records-grid torsion-records-grid other-records-grid" aria-label="Other mathematical records">
+        <article class="record-card torsion-record-card other-record-card">
+          <div class="record-head"><h3>Exact Elliptic Curve Rank</h3><p>highest unconditionally proved exact rank</p></div>
+          <div class="rank-block">
+            <div class="rank-cell">
+              <strong>22</strong>
+              <span class="rank-credit"><a class="record-source" href="https://dujella.github.io/tors/rankhist.html" target="_blank" rel="noopener noreferrer">Samuel Li (2026) <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span>
+            </div>
           </div>
-        </div>
-      </article>
-      <article class="record-card torsion-record-card other-record-card">
-        <div class="record-index"><i class="fa-solid fa-lock" aria-hidden="true"></i></div>
-        <div class="record-head"><h3>Rational Diophantine Tuple</h3><p>largest known size</p></div>
-        <div class="rank-block">
-          <div class="rank-cell">
-            <strong>6</strong>
-            <span class="rank-credit"><span><a class="record-source" href="https://arxiv.org/abs/math/9902081" target="_blank" rel="noopener noreferrer">Gibbs (1999) <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span></span>
+        </article>
+        <article class="record-card torsion-record-card other-record-card">
+          <div class="record-head"><h3>Genus-2 Points</h3><p>most rational points on one curve</p></div>
+          <div class="rank-block">
+            <div class="rank-cell">
+              <strong>≥738</strong>
+              <span class="rank-credit"><a class="record-source" href="https://math.mit.edu/~drew/g2ratpoints738/curve738.pdf" target="_blank" rel="noopener noreferrer">Andrew Sutherland (2026) <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span>
+            </div>
           </div>
-        </div>
-      </article>
-    </div>
-
-  </section>
-
-</div>
-
-<footer class="site-footer leaderboard-footer">
-  <div class="footer-inner">
-    <p class="data-source-note">Torsion rank records are compiled from Andrej Dujella’s <a href="https://dujella.github.io/tors/tors.html" target="_blank" rel="noopener noreferrer">elliptic-curve rank table <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a> and <a href="https://dujella.github.io/tors/generic.html" target="_blank" rel="noopener noreferrer">generic torsion tables <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>.</p>
-    <p class="record-color-key"><span><i class="color-swatch listed" aria-hidden="true"></i> Publicly acknowledged or listed record</span><span><i class="color-swatch local" aria-hidden="true"></i> Local result with published proof</span></p>
-    <div class="footer-bottom">
-      <span>&copy; 2026 C. R. Hill</span>
-    </div>
-  </div>
-</footer>
-
+        </article>
+        <article class="record-card torsion-record-card other-record-card">
+          <div class="record-head"><h3>Genus-3 Points</h3><p>most rational points on a hyperelliptic curve</p></div>
+          <div class="rank-block">
+            <div class="rank-cell">
+              <strong>≥212</strong>
+              <span class="rank-credit"><a class="record-source" href="https://math.mit.edu/~drew/g3ratpoints212.html" target="_blank" rel="noopener noreferrer">Lor team / Andrew Sutherland (2026) <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        </article>
+        <article class="record-card torsion-record-card other-record-card">
+          <div class="record-head"><h3>Rational Diophantine Tuple</h3><p>largest known size</p></div>
+          <div class="rank-block">
+            <div class="rank-cell">
+              <strong>6</strong>
+              <span class="rank-credit"><a class="record-source" href="https://arxiv.org/abs/math/9902081" target="_blank" rel="noopener noreferrer">Gibbs (1999) <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
 </body>
 </html>

@@ -296,10 +296,9 @@ main > section:last-child { border-bottom: 0; }
 
 .individual-curve-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
 .individual-curve-card { display: flex; flex-direction: column; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 15px; min-width: 0; }
-.curve-card-heading { display: flex; align-items: start; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+.curve-card-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .curve-card-heading h3 { color: var(--muted); font-size: 15px; font-weight: 600; }
-.curve-card-rank { font: 500 40px/1.15 var(--mono); color: var(--text); margin-top: 4px; }
-.curve-card-meta { color: var(--muted); font: 10px/1.4 var(--mono); text-transform: uppercase; }
+.curve-card-rank { flex-shrink: 0; font: 500 26px/1.15 var(--mono); color: var(--text); white-space: nowrap; }
 .curve-drawing { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
 .curve-card-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; font: 12px var(--mono); color: var(--muted); margin-top: auto; }
 .curve-card-footer strong { font-weight: 500; color: var(--text); }
